@@ -14,6 +14,9 @@ export default defineCliConfig({
     projectId,
     dataset,
   },
+  deployment: {
+    appId: 'ib8ee1ty3qse26ha3y0uii5w',
+  },
   typegen: {
     path: './sanity/**/*.{ts,tsx,js,jsx}',
     schema: '../sanity.schema.json',
